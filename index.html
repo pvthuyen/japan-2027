@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our 2027 Japan Autumn Family Trip 🍁</title>
+  <meta property="og:title" content="Our 2027 Japan Autumn Family Trip 🍁" />
+  <meta property="og:description" content="Thu 18 Nov – Thu 2 Dec 2027 · Week 1 is set! Tap through to pick your favorite Week 2 vibe." />
+  <meta property="og:type" content="website" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --background: #faf7f2;
+      --card: #ffffff;
+      --border: #e6dfd5;
+      --card-border: #ede7de;
+      --foreground: #1f1c18;
+      --muted-foreground: #6b6257;
+      --primary: #b8432e;
+      --primary-foreground: #ffffff;
+      --secondary: #f2ebe1;
+      --secondary-foreground: #3b332b;
+      --accent: #b8432e;
+      --chart-1: #d9534f;
+      --chart-2: #2b7a78;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #141210;
+        --card: #1e1b18;
+        --border: #332e29;
+        --card-border: #2b2622;
+        --foreground: #f5f0e8;
+        --muted-foreground: #a89f93;
+        --primary: #e0634c;
+        --primary-foreground: #ffffff;
+        --secondary: #2b2621;
+        --secondary-foreground: #ede6dc;
+        --accent: #f07b65;
+        --chart-1: #eb6b64;
+        --chart-2: #45a29e;
+      }
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
+  <div class="max-w-3xl mx-auto px-4 py-5 sm:px-6 sm:py-8 space-y-5">
+
+    <!-- Hero Header -->
+    <header class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 shadow-sm space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-[var(--secondary)] text-[var(--secondary-foreground)]">
+          🍁 Thu 18 Nov – Thu 2 Dec 2027 · 15 Days (14 Nights)
+        </span>
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-[var(--secondary)] text-[var(--secondary-foreground)]">
+          ✈️ SQ Business Class · Daytime/Afternoon Flights
+        </span>
+      </div>
+
+      <div>
+        <h1 class="text-xl sm:text-2xl font-bold tracking-tight text-[var(--foreground)]">
+          Our 2027 Japan Autumn Family Trip
+        </h1>
+        <p class="text-sm text-[var(--muted-foreground)] mt-1">
+          Week 1 (Days 1–8) is set for all three of us. Tap through below to pick your favorite <strong class="text-[var(--foreground)]">Week 2 vibe (Days 9–15)</strong>!
+        </p>
+      </div>
+
+      <!-- 3 Wife-First Promises -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 pt-1">
+        <div class="rounded-xl border border-[var(--card-border)] p-3 bg-[var(--background)]">
+          <div class="text-xs font-semibold text-[var(--foreground)]">✨ Zero 2-Hr Queue Stress</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Skipped DisneySea crowds for timed-entry art spaces &amp; queue-free toddler parks.</div>
+        </div>
+        <div class="rounded-xl border border-[var(--card-border)] p-3 bg-[var(--background)]">
+          <div class="text-xs font-semibold text-[var(--foreground)]">🧖‍♀️ Private In-Room Onsen</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Every countryside stay has our own open-air rotenburo—zero public-bath stress.</div>
+        </div>
+        <div class="rounded-xl border border-[var(--card-border)] p-3 bg-[var(--background)]">
+          <div class="text-xs font-semibold text-[var(--foreground)]">💆‍♀️ Spa Base During Climbing</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Climbing capped at 2–3 mornings while you get Sorano's rooftop pool &amp; PLAY! PARK.</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Spotlight Filter Bar -->
+    <div class="flex flex-wrap items-center justify-between gap-2 bg-[var(--card)] border border-[var(--border)] rounded-xl px-3.5 py-2.5 shadow-sm">
+      <span class="text-xs font-medium text-[var(--muted-foreground)]">Spotlight highlights for:</span>
+      <div class="flex flex-wrap gap-1.5" id="role-filters">
+        <button data-role="all" class="role-btn px-3 py-1.5 rounded-lg text-xs font-medium transition bg-[var(--primary)] text-[var(--primary-foreground)]">
+          👨‍👩‍👧 Everyone
+        </button>
+        <button data-role="wife" class="role-btn px-3 py-1.5 rounded-lg text-xs font-medium transition bg-[var(--secondary)] text-[var(--secondary-foreground)]">
+          💆‍♀️ For You
+        </button>
+        <button data-role="kid" class="role-btn px-3 py-1.5 rounded-lg text-xs font-medium transition bg-[var(--secondary)] text-[var(--secondary-foreground)]">
+          🧸 Our 3yo
+        </button>
+        <button data-role="husband" class="role-btn px-3 py-1.5 rounded-lg text-xs font-medium transition bg-[var(--secondary)] text-[var(--secondary-foreground)]">
+          🍸 Climbing &amp; Bars
+        </button>
+      </div>
+    </div>
+
+    <!-- Main Navigation Tabs -->
+    <nav class="grid grid-cols-2 sm:grid-cols-4 gap-2" aria-label="Itinerary Sections">
+      <button data-tab="week1" class="tab-btn rounded-xl px-3 py-2.5 text-xs sm:text-sm font-semibold border transition text-left sm:text-center bg-[var(--primary)] text-[var(--primary-foreground)] border-transparent shadow-sm">
+        <div>1. Week 1 (Set)</div>
+        <div class="text-xs font-normal opacity-85">Days 1–8 · Shared</div>
+      </button>
+      <button data-tab="optA" class="tab-btn rounded-xl px-3 py-2.5 text-xs sm:text-sm font-semibold border transition text-left sm:text-center bg-[var(--card)] text-[var(--foreground)] border-[var(--border)] shadow-sm">
+        <div>🌸 Option A</div>
+        <div class="text-xs font-normal text-[var(--muted-foreground)]">Nagoya &amp; Sakura</div>
+      </button>
+      <button data-tab="optB" class="tab-btn rounded-xl px-3 py-2.5 text-xs sm:text-sm font-semibold border transition text-left sm:text-center bg-[var(--card)] text-[var(--foreground)] border-[var(--border)] shadow-sm">
+        <div>🎄 Option B</div>
+        <div class="text-xs font-normal text-[var(--muted-foreground)]">Yokohama &amp; Izu</div>
+      </button>
+      <button data-tab="vote" class="tab-btn rounded-xl px-3 py-2.5 text-xs sm:text-sm font-semibold border transition text-left sm:text-center bg-[var(--card)] text-[var(--foreground)] border-[var(--border)] shadow-sm">
+        <div>⚖️ Compare</div>
+        <div class="text-xs font-normal text-[var(--muted-foreground)]">3-Tap Vibe Picker</div>
+      </button>
+    </nav>
+
+    <!-- TAB 1: SHARED WEEK 1 -->
+    <section id="panel-week1" class="tab-panel space-y-3.5">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-5 shadow-sm space-y-4">
+        <div class="flex items-center justify-between border-b border-[var(--card-border)] pb-3">
+          <div>
+            <h2 class="text-base sm:text-lg font-bold">Shared Week 1 · Tokyo, Wellness Spa &amp; Mt. Fuji</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">Thu 18 Nov – Fri 26 Nov (8 Nights · Same in both options)</p>
+          </div>
+          <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-[var(--secondary)] text-[var(--secondary-foreground)]">Set!</span>
+        </div>
+
+        <!-- Stop 1 -->
+        <div class="rounded-xl border border-[var(--card-border)] p-4 space-y-2.5 bg-[var(--background)]">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="text-sm font-bold">🏙️ Days 1–3 (Thu 18 – Sun 21 Nov) · Tokyo (Ginza / Azabudai)</span>
+            <span class="text-xs px-2 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)]">3 Nights · 25m from HND</span>
+          </div>
+          <ul class="space-y-1.5 text-xs sm:text-sm">
+            <li data-tags="wife kid" class="hl-item flex items-start gap-2 rounded-lg p-1.5 transition">
+              <span>🎨</span>
+              <span><strong>teamLab Borderless (Azabudai Hills):</strong> Timed-entry interactive flower &amp; light world right inside Tokyo's flagship café, architecture &amp; boutique complex.</span>
+            </li>
+            <li data-tags="kid wife" class="hl-item flex items-start gap-2 rounded-lg p-1.5 transition">
+              <span>🪵</span>
+              <span><strong>Tokyo Toy Museum &amp; Shinjuku Gyoen:</strong> Hands-on wooden toy schoolhouse in Yotsuya + crisp autumn maple stroll next door.</span>
+            </li>
+            <li data-tags="husband wife" class="hl-item flex items-start gap-2 rounded-lg p-1.5 transition">
+              <span>🍸</span>
+              <span><strong>Evenings:</strong> Ginza/Toranomon dining &amp; early-opening craft cocktail bars (<em>Virtù</em>, <em>Memento Mori</em>, <em>The SG Club</em>).</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Stop 2 -->
+        <div class="rounded-xl border border-[var(--card-border)] p-4 space-y-2.5 bg-[var(--background)]">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="text-sm font-bold">🌿 Days 4–6 (Sun 21 – Wed 24 Nov) · SORANO HOTEL (Tachikawa)</span>
+            <span class="text-xs px-2 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)]">3 Nights · Wellness Park Base</span>
+          </div>
+          <ul class="space-y-1.5 text-xs sm:text-sm">
+            <li data-tags="wife" class="hl-item flex items-start gap-2 rounded-lg p-1.5 transition">
+              <span>🧖‍♀️</span>
+              <span><strong>Rooftop Thermal Infinity Pool &amp; Green Springs:</strong> Solo spa swim overlooking Showa Kinen Park's golden ginkgo trees + open-air bakeries &amp; shops.</span>
+            </li>
+            <li data-tags="kid wife" class="hl-item flex items-start gap-2 rounded-lg p-1.5 transition">
+              <span>🎈</span>
+              <span><strong>PLAY! PARK &amp; PLAY! MUSEUM:</strong> Right downstairs from the hotel—Tokyo's coolest architect-designed indoor toddler playground &amp; picture-book exhibits.</span>
+            </li>
+            <li data-tags="husband" class="hl-item flex items-start gap-2 rounded-lg p-1.5 transition">
+              <span>🧗</span>
+              <span><strong>2–3 Morning Bouldering Sessions (Mitake Gorge):</strong> 40-min drive into Okutama's riverside boulders; optional sunny family soba lunch by the river!</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Stop 3 -->
+        <div class="rounded-xl border border-[var(--card-border)] p-4 space-y-2.5 bg-[var(--background)]">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="text-sm font-bold">🗻 Days 7–8 (Wed 24 – Fri 26 Nov) · Mt. Fuji &amp; Hakone Private Onsen</span>
+            <span class="text-xs px-2 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)]">2 Nights · Luxury Ryokan</span>
+          </div>
+          <ul class="space-y-1.5 text-xs sm:text-sm">
+            <li data-tags="kid wife" class="hl-item flex items-start gap-2 rounded-lg p-1.5 transition">
+              <span>🦁</span>
+              <span><strong>Fuji Safari Park:</strong> Drive our own warm car right alongside giraffes, lions &amp; elephants + feed baby kangaroos &amp; capybaras.</span>
+            </li>
+            <li data-tags="wife kid" class="hl-item flex items-start gap-2 rounded-lg p-1.5 transition">
+              <span>🛍️</span>
+              <span><strong>Gotemba Premium Outlets &amp; Hakone Open-Air Museum:</strong> Flagship luxury shopping under snow-capped Mt. Fuji + Picasso Pavilion &amp; giant rainbow <em>Woods of Net</em> kids' climber.</span>
+            </li>
+            <li data-tags="wife" class="hl-item flex items-start gap-2 rounded-lg p-1.5 transition">
+              <span>♨️</span>
+              <span><strong>In-Room Open-Air Rotenburo:</strong> 2 pampering nights (<em>Fufu Hakone / Kawaguchiko</em> style) with private hot spring bath &amp; multi-course kaiseki.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="flex justify-end gap-2 pt-1">
+          <button onclick="switchTab('optA')" class="px-4 py-2 rounded-xl text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)]">
+            See Week 2 · Option A 🌸 →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: OPTION A (NAGOYA, GHIBLI & SAKURA-MAPLES) -->
+    <section id="panel-optA" class="tab-panel hidden space-y-3.5">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-5 shadow-sm space-y-4">
+        <div class="flex flex-wrap items-start justify-between gap-2 border-b border-[var(--card-border)] pb-3">
+          <div>
+            <div class="text-xs font-semibold text-[var(--accent)] uppercase tracking-wide">Week 2 · Option A (Higher Scenery &amp; Park Wow-Factor)</div>
+            <h2 class="text-base sm:text-lg font-bold mt-0.5">🌸 Storybook Parks &amp; Rare "Sakura + Red Maples"</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">Quick 1h10m bullet train Mishima → Nagoya · Fly home from Tokyo (SQ 633) or Nagoya (SQ 671)</p>
+          </div>
+        </div>
+
+        <!-- Route Flow Pill Strip -->
+        <div class="flex flex-wrap items-center gap-1.5 text-xs bg-[var(--background)] border border-[var(--card-border)] rounded-xl p-3">
+          <span class="font-semibold">Hakone</span>
+          <span class="text-[var(--muted-foreground)]">─ 1h10m Shinkansen →</span>
+          <span class="font-semibold">Nagoya (3N)</span>
+          <span class="text-[var(--muted-foreground)]">─ 50m drive →</span>
+          <span class="font-semibold">Obara Sakura + Onsen (2N)</span>
+          <span class="text-[var(--muted-foreground)]">→</span>
+          <span class="font-semibold">HND / NGO ✈️ SIN</span>
+        </div>
+
+        <!-- Days 9-11 Nagoya -->
+        <div class="rounded-xl border border-[var(--card-border)] p-4 space-y-2.5 bg-[var(--background)]">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="text-sm font-bold">🧱 Days 9–11 (Fri 26 – Sun 28 Nov) · Nagoya Weekend (TIAD Parkside Hotel)</span>
+            <span class="text-xs px-2 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)]">3 Nights</span>
+          </div>
+          <ul class="space-y-1.5 text-xs sm:text-sm">
+            <li data-tags="kid wife" class="hl-item flex items-start gap-2 rounded-lg p-1.5 transition">
+              <span>🎢</span>
+              <span><strong>LEGOLAND Japan &amp; Ghibli Park:</strong> 5–20 min lines built specifically for 3-year-olds + strolling <em>My Neighbor Totoro</em>'s storybook world.</span>
+            </li>
+            <li data-tags="wife kid" class="hl-item flex items-start gap-2 rounded-lg p-1.5 transition">
+              <span>✨</span>
+              <span><strong>Nabana no Sato Illumination &amp; Jazz Dream Outlets:</strong> Japan's famous million-flower light tunnel (switches on at 5 PM!) right beside luxury outlet shopping.</span>
+            </li>
+            <li data-tags="husband" class="hl-item flex items-start gap-2 rounded-lg p-1.5 transition">
+              <span>🥃</span>
+              <span><strong>Evening Cocktail Craft:</strong> Intimate classic cocktail bars in Nishiki (<em>Bar Barns</em>, <em>Ark Barn</em>) + charcoal hitsumabushi.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Days 12-15 Sakura + Finale Onsen Toggle -->
+        <div class="rounded-xl border border-[var(--card-border)] p-4 space-y-3 bg-[var(--background)]">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="text-sm font-bold">🌸 Days 12–15 (Mon 29 Nov – Thu 2 Dec) · Winter Sakura + Finale Retreat</span>
+            <span class="text-xs px-2 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)]">3 Nights</span>
+          </div>
+
+          <div data-tags="wife kid" class="hl-item flex items-start gap-2 rounded-lg p-1.5 text-xs sm:text-sm transition">
+            <span>🍁</span>
+            <span><strong>Obara Shikizakura &amp; Korankei Gorge (Mon 29 Nov):</strong> The only place in Japan where <strong>10,000 pink cherry blossoms bloom right beside 4,000 crimson autumn maples</strong>!</span>
+          </div>
+
+          <!-- Sub-toggle for Finale Retreat -->
+          <div class="border-t border-[var(--card-border)] pt-3 space-y-2">
+            <div class="text-xs font-semibold text-[var(--muted-foreground)]">Pick your preferred 2-night finale retreat inside Option A:</div>
+            <div class="grid grid-cols-2 gap-2">
+              <button id="sub-gero" onclick="setSubA('gero')" class="rounded-lg px-3 py-2 text-xs font-semibold border transition bg-[var(--primary)] text-[var(--primary-foreground)] border-transparent">
+                ⛰️ Gero "Beauty-Skin" Onsen
+              </button>
+              <button id="sub-toba" onclick="setSubA('toba')" class="rounded-lg px-3 py-2 text-xs font-semibold border transition bg-[var(--card)] text-[var(--foreground)] border-[var(--border)]">
+                🦦 Ise-Shima Bay + Sea Otters
+              </button>
+            </div>
+            <div id="sub-gero-desc" class="rounded-lg p-3 bg-[var(--card)] border border-[var(--card-border)] text-xs space-y-1">
+              <div class="font-semibold text-[var(--foreground)]">Gero Onsen (1h30m north · Cypress Private Rotenburo)</div>
+              <p class="text-[var(--muted-foreground)]">One of Japan's Top 3 springs, famous for silky alkaline <em>"Bijin-no-Yu"</em> ("beauty-skin" water gentle on toddler skin too) + Hida wagyu dinner.</p>
+            </div>
+            <div id="sub-toba-desc" class="hidden rounded-lg p-3 bg-[var(--card)] border border-[var(--card-border)] text-xs space-y-1">
+              <div class="font-semibold text-[var(--foreground)]">Ise-Shima Bay Suites &amp; Toba Aquarium (1h45m south)</div>
+              <p class="text-[var(--muted-foreground)]">Coastal bay-view spa resort (<em>Shima Kanko Bay Suites</em> or <em>Amanemu</em>) + <strong>Toba Aquarium</strong> (the only place in Japan with adorable sea otters!) &amp; Mikimoto Pearl Island.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex justify-between items-center pt-1">
+          <button onclick="switchTab('week1')" class="px-3 py-2 rounded-xl text-xs font-medium bg-[var(--secondary)] text-[var(--secondary-foreground)]">
+            ← Shared Week 1
+          </button>
+          <button onclick="switchTab('optB')" class="px-4 py-2 rounded-xl text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)]">
+            Compare Option B 🎄 →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: OPTION B (YOKOHAMA & IZU VILLA) -->
+    <section id="panel-optB" class="tab-panel hidden space-y-3.5">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-5 shadow-sm space-y-4">
+        <div class="flex flex-wrap items-start justify-between gap-2 border-b border-[var(--card-border)] pb-3">
+          <div>
+            <div class="text-xs font-semibold text-[var(--accent)] uppercase tracking-wide">Week 2 · Option B (Slowest Pace &amp; Zero Bullet Trains)</div>
+            <h2 class="text-base sm:text-lg font-bold mt-0.5">🎄 Harbor Christmas Market &amp; Izu Forest/Ocean Villa</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">Zero bullet trains · Short 30–90m drives · Fly straight home from Haneda (SQ 633 16:40)</p>
+          </div>
+        </div>
+
+        <!-- Route Flow Pill Strip -->
+        <div class="flex flex-wrap items-center gap-1.5 text-xs bg-[var(--background)] border border-[var(--card-border)] rounded-xl p-3">
+          <span class="font-semibold">Hakone</span>
+          <span class="text-[var(--muted-foreground)]">─ 1h drive →</span>
+          <span class="font-semibold">Yokohama Bay (3N)</span>
+          <span class="text-[var(--muted-foreground)]">─ scenic coast →</span>
+          <span class="font-semibold">Izu Private Villa (3N)</span>
+          <span class="text-[var(--muted-foreground)]">→</span>
+          <span class="font-semibold">Haneda HND ✈️ SIN</span>
+        </div>
+
+        <!-- Days 9-11 Yokohama -->
+        <div class="rounded-xl border border-[var(--card-border)] p-4 space-y-2.5 bg-[var(--background)]">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="text-sm font-bold">🎡 Days 9–11 (Fri 26 – Sun 28 Nov) · Yokohama Minato Mirai</span>
+            <span class="text-xs px-2 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)]">3 Nights · Harborfront</span>
+          </div>
+          <ul class="space-y-1.5 text-xs sm:text-sm">
+            <li data-tags="wife kid" class="hl-item flex items-start gap-2 rounded-lg p-1.5 transition">
+              <span>🎄</span>
+              <span><strong>Red Brick Warehouse Christmas Market:</strong> Festive European-style harbor lights, hot chocolate, waterfront boardwalk &amp; bay cable car.</span>
+            </li>
+            <li data-tags="kid wife" class="hl-item flex items-start gap-2 rounded-lg p-1.5 transition">
+              <span>🍜</span>
+              <span><strong>Flagship Anpanman Museum &amp; Cupnoodles Museum:</strong> Peak magic at age 3 + designing &amp; taking home our own custom Cup Noodles.</span>
+            </li>
+            <li data-tags="husband" class="hl-item flex items-start gap-2 rounded-lg p-1.5 transition">
+              <span>🍸</span>
+              <span><strong>Birthplace of Japanese Cocktails:</strong> Historic Bashamichi bars (<em>Bar Noble</em>, <em>Sea Guardian II</em> at Hotel New Grand).</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Days 12-15 Izu -->
+        <div class="rounded-xl border border-[var(--card-border)] p-4 space-y-2.5 bg-[var(--background)]">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="text-sm font-bold">🍊 Days 12–15 (Mon 29 Nov – Thu 2 Dec) · Izu Luxury Villa &amp; Capybaras</span>
+            <span class="text-xs px-2 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)]">3 Slow Nights</span>
+          </div>
+          <ul class="space-y-1.5 text-xs sm:text-sm">
+            <li data-tags="wife" class="hl-item flex items-start gap-2 rounded-lg p-1.5 transition">
+              <span>🥂</span>
+              <span><strong>Forest or Ocean Private-Onsen Villa:</strong> Unpack once for 3 unhurried nights at <em>Arcana Izu</em> (French-Japanese fine-dining auberge over the river) or <em>ABBA Resorts Zagyosoh</em>.</span>
+            </li>
+            <li data-tags="kid wife" class="hl-item flex items-start gap-2 rounded-lg p-1.5 transition">
+              <span>♨️</span>
+              <span><strong>Capybara Hot Yuzu Bath (Izu Shaboten Zoo):</strong> Watch capybaras soak in steaming citrus baths + late-Nov maple illumination at Shuzenji.</span>
+            </li>
+            <li data-tags="wife kid husband" class="hl-item flex items-start gap-2 rounded-lg p-1.5 transition">
+              <span>🚗</span>
+              <span><strong>Zero Train Hassle Home:</strong> Leisurely Thursday drive straight to Haneda Airport, drop the car at Terminal 3 &amp; board 4:40 PM flight home.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="flex justify-between items-center pt-1">
+          <button onclick="switchTab('optA')" class="px-3 py-2 rounded-xl text-xs font-medium bg-[var(--secondary)] text-[var(--secondary-foreground)]">
+            ← Option A (Nagoya)
+          </button>
+          <button onclick="switchTab('vote')" class="px-4 py-2 rounded-xl text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)]">
+            Take 3-Tap Vibe Picker ⚖️ →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: SIDE-BY-SIDE METERS & 3-TAP VIBE PICKER -->
+    <section id="panel-vote" class="tab-panel hidden space-y-4">
+      <!-- Visual Meter Comparison -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-5 shadow-sm space-y-3.5">
+        <h2 class="text-base sm:text-lg font-bold">At-a-Glance Vibe Meters (Week 2)</h2>
+        <div class="space-y-3 text-xs">
+          <div>
+            <div class="flex justify-between mb-1">
+              <span class="font-semibold">🌸 Once-in-a-Lifetime Scenery (Sakura + Red Maples)</span>
+              <span class="text-[var(--muted-foreground)]">Option A edges out</span>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <div class="bg-[var(--background)] rounded-full h-2.5 overflow-hidden border border-[var(--card-border)]">
+                <div class="h-full rounded-full" style="width: 96%; background: var(--chart-1);"></div>
+              </div>
+              <div class="bg-[var(--background)] rounded-full h-2.5 overflow-hidden border border-[var(--card-border)]">
+                <div class="h-full rounded-full" style="width: 78%; background: var(--chart-2);"></div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between mb-1">
+              <span class="font-semibold">🧸 3-Year-Old Park Variety (LEGOLAND + Ghibli vs Anpanman + Zoo)</span>
+              <span class="text-[var(--muted-foreground)]">Option A edges out</span>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <div class="bg-[var(--background)] rounded-full h-2.5 overflow-hidden border border-[var(--card-border)]">
+                <div class="h-full rounded-full" style="width: 95%; background: var(--chart-1);"></div>
+              </div>
+              <div class="bg-[var(--background)] rounded-full h-2.5 overflow-hidden border border-[var(--card-border)]">
+                <div class="h-full rounded-full" style="width: 84%; background: var(--chart-2);"></div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex justify-between mb-1">
+              <span class="font-semibold">🛋️ Slow Pace &amp; Zero Bullet-Train Effort</span>
+              <span class="text-[var(--muted-foreground)]">Option B wins</span>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <div class="bg-[var(--background)] rounded-full h-2.5 overflow-hidden border border-[var(--card-border)]">
+                <div class="h-full rounded-full" style="width: 74%; background: var(--chart-1);"></div>
+              </div>
+              <div class="bg-[var(--background)] rounded-full h-2.5 overflow-hidden border border-[var(--card-border)]">
+                <div class="h-full rounded-full" style="width: 98%; background: var(--chart-2);"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between pt-1 text-xs text-[var(--muted-foreground)]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full inline-block" style="background: var(--chart-1);"></span> Left bar: Option A (Nagoya)</span>
+            <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full inline-block" style="background: var(--chart-2);"></span> Right bar: Option B (Yokohama &amp; Izu)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive 3-Question Wife Picker -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-5 shadow-sm space-y-4">
+        <div>
+          <h2 class="text-base sm:text-lg font-bold">Quick 3-Tap Vibe Matcher</h2>
+          <p class="text-xs text-[var(--muted-foreground)]">Tap whichever sounds better on each row, then copy your pick in 1 tap:</p>
+        </div>
+
+        <div class="space-y-3">
+          <!-- Q1 -->
+          <div class="space-y-1.5">
+            <div class="text-xs font-semibold">1. Weekend #2 Daytime Fun:</div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <button onclick="pickQ(0, 'A')" id="q0-A" class="q-btn rounded-xl p-3 text-left text-xs border border-[var(--border)] bg-[var(--background)] transition">
+                <div class="font-bold text-[var(--foreground)]">🌸 LEGOLAND + Ghibli + Flower Lights</div>
+                <div class="text-[var(--muted-foreground)] mt-0.5">Storybook worlds, toddler coasters &amp; Nabana no Sato + outlets</div>
+              </button>
+              <button onclick="pickQ(0, 'B')" id="q0-B" class="q-btn rounded-xl p-3 text-left text-xs border border-[var(--border)] bg-[var(--background)] transition">
+                <div class="font-bold text-[var(--foreground)]">🎄 Harbor Christmas Market + Anpanman</div>
+                <div class="text-[var(--muted-foreground)] mt-0.5">Festive bay lights in Yokohama &amp; custom Cupnoodles Museum</div>
+              </button>
+            </div>
+          </div>
+
+          <!-- Q2 -->
+          <div class="space-y-1.5">
+            <div class="text-xs font-semibold">2. Scenery vs. Travel Pace:</div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <button onclick="pickQ(1, 'A')" id="q1-A" class="q-btn rounded-xl p-3 text-left text-xs border border-[var(--border)] bg-[var(--background)] transition">
+                <div class="font-bold text-[var(--foreground)]">🌸 Pink Winter Sakura + Red Maples</div>
+                <div class="text-[var(--muted-foreground)] mt-0.5">Happy with a 1h10m bullet train to see rare cherry blossoms &amp; maples together</div>
+              </button>
+              <button onclick="pickQ(1, 'B')" id="q1-B" class="q-btn rounded-xl p-3 text-left text-xs border border-[var(--border)] bg-[var(--background)] transition">
+                <div class="font-bold text-[var(--foreground)]">🎄 Zero Bullet Trains &amp; Slow Mornings</div>
+                <div class="text-[var(--muted-foreground)] mt-0.5">Keep every drive short near Tokyo + watch capybaras in hot yuzu baths</div>
+              </button>
+            </div>
+          </div>
+
+          <!-- Q3 -->
+          <div class="space-y-1.5">
+            <div class="text-xs font-semibold">3. Finale Private-Onsen Retreat:</div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <button onclick="pickQ(2, 'A')" id="q2-A" class="q-btn rounded-xl p-3 text-left text-xs border border-[var(--border)] bg-[var(--background)] transition">
+                <div class="font-bold text-[var(--foreground)]">🌸 Silky "Beauty-Skin" Spa or Sea Otter Bay</div>
+                <div class="text-[var(--muted-foreground)] mt-0.5">Gero alkaline mountain spring OR Ise-Shima Bay Suites + Toba sea otters</div>
+              </button>
+              <button onclick="pickQ(2, 'B')" id="q2-B" class="q-btn rounded-xl p-3 text-left text-xs border border-[var(--border)] bg-[var(--background)] transition">
+                <div class="font-bold text-[var(--foreground)]">🎄 3 Nights at Izu French-Japanese Villa</div>
+                <div class="text-[var(--muted-foreground)] mt-0.5">Unpack once at Arcana Izu / Zagyosoh before driving straight to Haneda</div>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Result Box -->
+        <div id="quiz-result" class="rounded-xl border border-[var(--card-border)] p-4 bg-[var(--background)] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <div id="result-title" class="text-sm font-bold text-[var(--foreground)]">Tap all 3 rows above to see your match!</div>
+            <div id="result-sub" class="text-xs text-[var(--muted-foreground)] mt-0.5">Then tap Copy My Pick to paste straight into WhatsApp/Telegram.</div>
+          </div>
+          <button id="copy-btn" onclick="copyChoice()" class="shrink-0 px-4 py-2.5 rounded-xl text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)] opacity-60 cursor-not-allowed" disabled>
+            📋 Copy My Pick
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <script>
+    const state = {
+      tab: 'week1',
+      role: 'all',
+      subA: 'gero',
+      answers: [null, null, null]
+    };
+
+    function switchTab(tabId) {
+      state.tab = tabId;
+      document.querySelectorAll('.tab-panel').forEach(el => {
+        el.classList.toggle('hidden', el.id !== 'panel-' + tabId);
+      });
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        const active = btn.dataset.tab === tabId;
+        btn.className = active
+          ? 'tab-btn rounded-xl px-3 py-2.5 text-xs sm:text-sm font-semibold border transition text-left sm:text-center bg-[var(--primary)] text-[var(--primary-foreground)] border-transparent shadow-sm'
+          : 'tab-btn rounded-xl px-3 py-2.5 text-xs sm:text-sm font-semibold border transition text-left sm:text-center bg-[var(--card)] text-[var(--foreground)] border-[var(--border)] shadow-sm';
+        const sub = btn.querySelector('div:last-child');
+        if (sub) {
+          sub.className = active ? 'text-xs font-normal opacity-85' : 'text-xs font-normal text-[var(--muted-foreground)]';
+        }
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+    });
+
+    function setRole(role) {
+      state.role = role;
+      document.querySelectorAll('.role-btn').forEach(btn => {
+        const active = btn.dataset.role === role;
+        btn.className = active
+          ? 'role-btn px-3 py-1.5 rounded-lg text-xs font-medium transition bg-[var(--primary)] text-[var(--primary-foreground)]'
+          : 'role-btn px-3 py-1.5 rounded-lg text-xs font-medium transition bg-[var(--secondary)] text-[var(--secondary-foreground)]';
+      });
+      document.querySelectorAll('.hl-item').forEach(item => {
+        const tags = (item.dataset.tags || '').split(' ');
+        if (role === 'all') {
+          item.classList.remove('opacity-35', 'bg-[var(--secondary)]');
+        } else if (tags.includes(role)) {
+          item.classList.remove('opacity-35');
+          item.classList.add('bg-[var(--secondary)]');
+        } else {
+          item.classList.remove('bg-[var(--secondary)]');
+          item.classList.add('opacity-35');
+        }
+      });
+    }
+
+    document.querySelectorAll('.role-btn').forEach(btn => {
+      btn.addEventListener('click', () => setRole(btn.dataset.role));
+    });
+
+    function setSubA(choice) {
+      state.subA = choice;
+      const geroBtn = document.getElementById('sub-gero');
+      const tobaBtn = document.getElementById('sub-toba');
+      const geroDesc = document.getElementById('sub-gero-desc');
+      const tobaDesc = document.getElementById('sub-toba-desc');
+      if (choice === 'gero') {
+        geroBtn.className = 'rounded-lg px-3 py-2 text-xs font-semibold border transition bg-[var(--primary)] text-[var(--primary-foreground)] border-transparent';
+        tobaBtn.className = 'rounded-lg px-3 py-2 text-xs font-semibold border transition bg-[var(--card)] text-[var(--foreground)] border-[var(--border)]';
+        geroDesc.classList.remove('hidden');
+        tobaDesc.classList.add('hidden');
+      } else {
+        tobaBtn.className = 'rounded-lg px-3 py-2 text-xs font-semibold border transition bg-[var(--primary)] text-[var(--primary-foreground)] border-transparent';
+        geroBtn.className = 'rounded-lg px-3 py-2 text-xs font-semibold border transition bg-[var(--card)] text-[var(--foreground)] border-[var(--border)]';
+        tobaDesc.classList.remove('hidden');
+        geroDesc.classList.add('hidden');
+      }
+      updateQuizResult();
+    }
+
+    function pickQ(idx, val) {
+      state.answers[idx] = val;
+      ['A', 'B'].forEach(opt => {
+        const btn = document.getElementById(`q${idx}-${opt}`);
+        const selected = opt === val;
+        btn.className = selected
+          ? 'q-btn rounded-xl p-3 text-left text-xs border-2 border-[var(--primary)] bg-[var(--secondary)] transition'
+          : 'q-btn rounded-xl p-3 text-left text-xs border border-[var(--border)] bg-[var(--background)] transition opacity-75';
+      });
+      updateQuizResult();
+    }
+
+    function updateQuizResult() {
+      const answered = state.answers.filter(Boolean);
+      const titleEl = document.getElementById('result-title');
+      const subEl = document.getElementById('result-sub');
+      const copyBtn = document.getElementById('copy-btn');
+
+      if (answered.length < 3) {
+        titleEl.textContent = `${answered.length}/3 picked — tap ${3 - answered.length} more to see your match!`;
+        subEl.textContent = 'Week 1 (Tokyo + Sorano Spa + Mt. Fuji/Hakone) is included either way.';
+        copyBtn.disabled = true;
+        copyBtn.className = 'shrink-0 px-4 py-2.5 rounded-xl text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)] opacity-60 cursor-not-allowed';
+        return;
+      }
+
+      const countA = state.answers.filter(x => x === 'A').length;
+      const finaleLabel = state.subA === 'gero' ? 'Gero Beauty-Skin Onsen' : 'Ise-Shima Bay + Toba Sea Otters';
+
+      if (countA >= 2) {
+        titleEl.textContent = `🌸 Match: Option A — Nagoya, Ghibli & Winter Sakura (${countA}/3)`;
+        subEl.textContent = `Preferred finale: ${finaleLabel}. Return flight Thu 2 Dec (HND SQ 633 or NGO SQ 671).`;
+      } else {
+        titleEl.textContent = `🎄 Match: Option B — Yokohama Christmas Market & Izu Villa (${3 - countA}/3)`;
+        subEl.textContent = `Zero bullet trains, 3 slow villa nights in Izu & smooth Thu 2 Dec flight from Haneda (SQ 633).`;
+      }
+
+      copyBtn.disabled = false;
+      copyBtn.className = 'shrink-0 px-4 py-2.5 rounded-xl text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)] cursor-pointer shadow-sm';
+    }
+
+    function copyChoice() {
+      const countA = state.answers.filter(x => x === 'A').length;
+      const finaleLabel = state.subA === 'gero' ? 'Gero Beauty-Skin Onsen' : 'Ise-Shima Bay + Toba Sea Otters';
+      const winner = countA >= 2
+        ? `🌸 Let's do Option A (Nagoya + LEGOLAND/Ghibli + Obara Sakura & Maples, with ${finaleLabel}!)`
+        : `🎄 Let's do Option B (Yokohama Christmas Market + Anpanman + 3 slow nights in Izu Private Villa!)`;
+      const text = `Japan Nov 2027 Pick: ${winner} [Choices: 1=${state.answers[0]}, 2=${state.answers[1]}, 3=${state.answers[2]}]`;
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showCopied());
+      } else {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        showCopied();
+      }
+    }
+
+    function showCopied() {
+      const copyBtn = document.getElementById('copy-btn');
+      const prev = copyBtn.textContent;
+      copyBtn.textContent = '✅ Copied!';
+      setTimeout(() => { copyBtn.textContent = prev; }, 2000);
+    }
+  </script>
+</body>
+</html>
